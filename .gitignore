@@ -1,0 +1,9 @@
+.idea/
+venv/
+.venv/
+__pycache__/
+env/
+*.sqlite*
+*.py[cod]
+.pytest_cache/
+.env
